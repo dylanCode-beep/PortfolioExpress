@@ -21,10 +21,10 @@ export default function Footer(){
      <Stack align={{base:"center",md:"flex-start"}}>
       <Text fontWeight="600" mt={2}>Liens Rapides</Text>
       <Link href="/">Accueil</Link>
-      <Link href="/about">A propos</Link>
-      <Link href="/portfolio">Portofolio</Link>
+      <Link href="/About">A propos</Link>
+      <Link href="/Portfolio">Portofolio</Link>
       <Link href="/#contacts">Contacts</Link>
-      <Link href="/services">Mes Services</Link>
+      <Link href="Services">Mes Services</Link>
      </Stack>
      <Stack align={{base:"center",md:"flex-start"}}>
       <Text fontWeight="600" mb={2}>Ressources</Text>

@@ -6,19 +6,7 @@ import {Box, Heading, SimpleGrid, Text, VStack,Icon, Button, IconButton} from '@
 import { FaLaptopCode, FaMobileAlt, FaPaintBrush, FaPhone, FaTools } from "react-icons/fa"
 import { MdEditNote, MdSchool } from "react-icons/md"
 
-export const metadata = {
-  title: "Portfolio moukoko nlom emmanuel",
-  description: "Decouvrez mes projets et comptenecs en developpement web et mobile",
-  keywords:['Moukoko Nlom', 'portfolio','React','Next.js','Developpeur cameroun','developpeur freelance '],
-  openGraph: {
-    title:'Portfolio moukoko nlom emmanuel',
-    description:'Decouvrez mes projets et comptenecs en developpement web et mobile',
-    url:'https://portfoliomoukokonlom.onrender.com',
-    siteName:'Portfolio moukoko nlom emmanuel',
-    image:[]
-  },
-  twitter:'summary_large_image'
-};
+
 
 export default function Services(){
  return (

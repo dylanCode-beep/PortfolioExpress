@@ -3,19 +3,7 @@ import NavBar from "@/components/NavBar";
 import Footer from "@/components/Footer";
 import { Box, Button, Container, Heading, Text, VStack } from "@chakra-ui/react";
 
-export const metadata = {
-  title: "Portfolio moukoko nlom emmanuel",
-  description: "Decouvrez mes projets et comptenecs en developpement web et mobile",
-  keywords:['Moukoko Nlom', 'portfolio','React','Next.js','Developpeur cameroun','developpeur freelance '],
-  openGraph: {
-    title:'Portfolio moukoko nlom emmanuel',
-    description:'Decouvrez mes projets et comptenecs en developpement web et mobile',
-    url:'https://portfoliomoukokonlom.onrender.com',
-    siteName:'Portfolio moukoko nlom emmanuel',
-    image:[]
-  },
-  twitter:'summary_large_image'
-};
+
 
 export default function About(){
  return (

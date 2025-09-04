@@ -20,10 +20,21 @@ export const metadata = {
     description:'Decouvrez mes projets et comptenecs en developpement web et mobile',
     url:'https://portfoliomoukokonlom.onrender.com',
     siteName:'Portfolio moukoko nlom emmanuel',
-    image:[]
+ images: [
+      {
+        url: "/og-image.png",
+        width: 800,
+        height: 600,
+      },
+    ],
   },
-  twitter:'summary_large_image'
+  twitter: {
+    card: "summary_large_image",
+    site: "@monsite",
+    images: ["/og-image.png"],
+  },
 };
+
 
 export default function RootLayout({ children }) {
 

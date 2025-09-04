@@ -20,9 +20,9 @@ export default function  NavBar() {
         </Box>
         <HStack spacing={8} display={{base:"none", md:"flex"}}>
          <Button as={Link} variant={'ghost'}  bg={'#FAF3C0'}  href='/'><MotionText whileHover={{scale:1.1,bgColor:'#FAF3C0'}} transition={{type:"spring",stiffness:100}} cursor={'pointer'} fontWeight={'bold'} >Accueil</MotionText></Button>
-         <Link href='/About'><MotionText whileHover={{scale:1.1,color:"#1A3F80"}} transition={{type:"spring",stiffness:100}} cursor={'pointer'} fontWeight={'bold'} >A propos</MotionText></Link>
-         <Link href='/Portfolio'><MotionText whileHover={{scale:1.1,color:"#1A3F80"}} transition={{type:"spring",stiffness:100}} cursor={'pointer'} fontWeight={'bold'} >Portfolio</MotionText></Link>
-         <Link href='/Services'><MotionText whileHover={{scale:1.1,color:"#1A3F80"}} transition={{type:"spring",stiffness:100}} cursor={'pointer'} fontWeight={'bold'} >Services</MotionText></Link>
+         <Link href='/about'><MotionText whileHover={{scale:1.1,color:"#1A3F80"}} transition={{type:"spring",stiffness:100}} cursor={'pointer'} fontWeight={'bold'} >A propos</MotionText></Link>
+         <Link href='/portfolio'><MotionText whileHover={{scale:1.1,color:"#1A3F80"}} transition={{type:"spring",stiffness:100}} cursor={'pointer'} fontWeight={'bold'} >Portfolio</MotionText></Link>
+         <Link href='/services'><MotionText whileHover={{scale:1.1,color:"#1A3F80"}} transition={{type:"spring",stiffness:100}} cursor={'pointer'} fontWeight={'bold'} >Services</MotionText></Link>
          <Link href='/#contacts'><MotionText whileHover={{scale:1.1,color:"#1A3F80"}} transition={{type:"spring",stiffness:100}} cursor={'pointer'} fontWeight={'bold'} >Contacts</MotionText></Link>
         </HStack>
         <HStack spacing={4} ml={8} display={{base:"none",md:"flex"}}>

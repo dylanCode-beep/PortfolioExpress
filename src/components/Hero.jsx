@@ -59,7 +59,7 @@ export default function Hero() {
         whileHover={{y:-5, boxShadow:"0px 8px 15px rgba(0,0,0,0.2)"}} 
         whileTap={{y:0,boxShadow:"0px 4px 6px rgba(0,0,0,0.1)"}}
         transition={{type:"spring",stiffness:300}}
-        src='IMG_1847.JPG'
+        src='/images/IMG_1847.JPG'
        borderRadius={'full'}
        boxSize={{base:"200px",md:"300px"}}
        objectFit={'cover'}

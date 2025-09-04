@@ -4,6 +4,20 @@ import {Box,Text, Heading, FormControl, VStack, Button, Flex, HStack, Divider, F
 import Link from 'next/link';
 import { FaFacebook, FaGithub, FaGoogle } from 'react-icons/fa6';
 
+export const metadata = {
+  title: "Portfolio moukoko nlom emmanuel",
+  description: "Decouvrez mes projets et comptenecs en developpement web et mobile",
+  keywords:['Moukoko Nlom', 'portfolio','React','Next.js','Developpeur cameroun','developpeur freelance '],
+  openGraph: {
+    title:'Portfolio moukoko nlom emmanuel',
+    description:'Decouvrez mes projets et comptenecs en developpement web et mobile',
+    url:'https://portfoliomoukokonlom.onrender.com',
+    siteName:'Portfolio moukoko nlom emmanuel',
+    image:[]
+  },
+  twitter:'summary_large_image'
+};
+
 export default function  register () {
  return (
   <Flex  bgColor={'#FAF3C0'}  minH="100vh" align="center" justify={'center'} px={2}>

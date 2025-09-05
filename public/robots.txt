@@ -2,4 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://portfoliomoukokonlom.onrender.com/sitemap.xml
-robots: https://portfoliomoukokonlom.onrender.com/robots.txt

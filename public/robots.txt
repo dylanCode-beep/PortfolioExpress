@@ -1,9 +1,5 @@
-# *
 User-agent: *
 Allow: /
 
-# Host
-Host: https://portfoliomoukokonlom.onrender.com/
-
-# Sitemaps
 Sitemap: https://portfoliomoukokonlom.onrender.com/sitemap.xml
+roboto: https://portfoliomoukokonlom.onrender.com/robots.txt

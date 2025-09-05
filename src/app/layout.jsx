@@ -11,30 +11,12 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata = {
-  title: "Portfolio moukoko nlom emmanuel",
-  description: "Decouvrez mes projets et comptenecs en developpement web et mobile",
-  keywords:['Moukoko Nlom', 'portfolio','React','Next.js','Developpeur cameroun','developpeur freelance '],
-  openGraph: {
-    title:'Portfolio moukoko nlom emmanuel',
-    description:'Decouvrez mes projets et comptenecs en developpement web et mobile',
-    url:'https://portfoliomoukokonlom.onrender.com',
-    siteName:'https://portfoliomoukokonlom.onrender.com/sitemap.xml',
- images: [
-      {
-        url: "/og-image.png",
-        width: 800,
-        height: 600,
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    site: "https://portfoliomoukokonlom.onrender.com/sitemap.xml",
-    images: ["/og-image.png"],
-  },
-};
 
+export const metadata = {
+  title: "Portfolio Moukoko Nlom",
+  description: "Développeur fullstack junior au Cameroun. Découvrez mes projets et services.",
+  metadataBase: new URL("https://portfoliomoukokonlom.onrender.com"),
+};
 
 export default function RootLayout({ children }) {
 
